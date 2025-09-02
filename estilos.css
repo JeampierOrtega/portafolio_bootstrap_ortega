@@ -1,0 +1,413 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-style: italic;
+    line-height: 1.6;
+    background: linear-gradient(to right, #89f7fe, #66a6ff);
+
+    color: #333;
+    scroll-behavior: smooth;
+    text-align: center;
+    min-height: 100vh;
+    background-attachment: fixed;
+  }
+  
+
+/* Quitamos estilos antiguos de header y nav para evitar conflicto con Bootstrap */
+
+/* Secciones */
+section {
+  padding: 2rem;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+section.mostrar {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+h2 {
+  margin-bottom: 1rem;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.proyecto {
+  background: white;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s;
+}
+
+.proyecto:hover {
+  transform: scale(1.02);
+}
+
+.proyecto img {
+  max-width: 100%;
+  border-radius: 4px;
+}
+
+.habilidades {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center; /* centramos */
+  padding-left: 0; /* removemos padding por si es lista */
+  list-style: none; /* removemos bullets */
+}
+
+.habilidades li {
+  background: #ddd;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  transition: background 0.3s;
+}
+
+.habilidades li:hover {
+  background: #bbb;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 600px;
+  margin: 0 auto; /* centrado */
+  text-align: left;
+}
+
+input, textarea {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: 'Poppins', sans-serif;
+  width: 100%;
+  font-size: 1rem;
+  font-style: normal; /* para que no se vea cursiva en inputs */
+}
+
+button {
+  padding: 0.5rem;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: transform 0.3s, background 0.3s;
+  font-size: 1.1rem;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(to right, #2c5364, #203a43, #0f2027);
+}
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+/* --- Estilos para la sección sobre mí --- */
+.perfil {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 1rem;
+  justify-content: center; /* centramos el contenido */
+}
+
+.foto-perfil {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #2a5298;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.descripcion {
+  max-width: 600px;
+  text-align: justify;
+}
+
+#sobre-mi {
+  border: solid 1px #ccc;
+  padding: 1rem;
+  margin-bottom: 2rem;
+}
+
+.mostrar {
+  border: solid 1px #ccc;
+  padding: 1rem;
+  text-align: center;
+}
+/* Ajusta el tamaño del carousel */
+.carousel {
+    max-width: 800px; /* ancho máximo */
+    margin: 2rem auto; /* centrado horizontal con margen arriba y abajo */
+    border-radius: 15px; /* bordes redondeados */
+    overflow: hidden; /* para que las esquinas redondeadas funcionen bien */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* sombra suave */
+  }
+  
+  /* Las imágenes ocupan todo el contenedor y tienen bordes redondeados */
+  .carousel img {
+    max-height: 400px; /* altura máxima */
+    width: 100%; /* ancho total */
+    object-fit: cover; /* recortar la imagen para que encaje bien */
+    border-radius: 15px 15px 0 0; /* solo las esquinas superiores redondeadas */
+  }
+  
+  /* Fondo oscuro translúcido para el texto de los captions */
+  .carousel-caption {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 0 0 15px 15px; /* bordes redondeados en la parte inferior */
+    padding: 1rem;
+    bottom: 0;
+  }
+  
+  /* Texto del caption */
+  .carousel-caption h5,
+  .carousel-caption p {
+    color: #fff;
+    margin: 0;
+  }
+  
+  /* Ajustar tamaño del texto para que se vea bien */
+  .carousel-caption h5 {
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+  
+  .carousel-caption p {
+    font-size: 1rem;
+  }
+/* Contenedor general */
+#tarjetas {
+    margin-top: 40px;
+  }
+  
+  /* Estilo general de las tarjetas */
+  .tarjeta-hover {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    color: #fff;
+  }
+  
+  /* Imágenes en las tarjetas */
+  .tarjeta-hover .card-img-top {
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    height: 180px;
+    object-fit: cover;
+    filter: brightness(0.85);
+    transition: filter 0.3s ease;
+  }
+  
+  /* Cuerpo de la tarjeta */
+  .tarjeta-hover .card-body {
+    padding: 20px;
+  }
+  
+  /* Títulos */
+  .tarjeta-hover .card-title {
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+    color: #fff;
+  }
+  
+  /* Texto */
+  .tarjeta-hover .card-text {
+    font-size: 1rem;
+    color: #e0e0e0;
+    margin-bottom: 1rem;
+  }
+  
+  /* Botones */
+  .tarjeta-hover .btn-primary {
+    background: #ff6a00;
+    border: none;
+    padding: 10px 20px;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: background 0.3s ease;
+    color: #fff;
+  }
+  
+  .tarjeta-hover .btn-primary:hover {
+    background: #e65c00;
+    box-shadow: 0 0 12px #ff6a00;
+  }
+  
+  /* Efecto hover en la tarjeta */
+  .tarjeta-hover:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(255, 106, 0, 0.6);
+  }
+  
+  /* Efecto hover en la imagen */
+  .tarjeta-hover:hover .card-img-top {
+    filter: brightness(1);
+  }
+    
+  /* Menú fijo profesional */
+nav {
+    position: fixed; /* fijo en pantalla */
+    top: 20px; /* distancia del borde superior */
+    left: 50%; /* centrado horizontal */
+    transform: translateX(-50%);
+    background: #203a43; /* azul oscuro */
+    border-radius: 8px;
+    box-shadow: 0 8px 15px rgba(32, 58, 67, 0.4);
+    padding: 0.8rem 2rem;
+    display: flex;
+    gap: 2rem;
+    z-index: 1000;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  /* Estilo de los links */
+  nav a {
+    color: #d0e8f2;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+    position: relative;
+    cursor: pointer;
+  }
+  
+  /* Hover en links */
+  nav a:hover {
+    color: #89cfff;
+  }
+  
+  /* Clase especial para Contacto */
+  nav a.contacto {
+    position: relative;
+  }
+/* Estilos para las barras con etiquetas a la izquierda */
+.skill-bar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .skill-label {
+    flex: 0 0 120px; /* ancho fijo para las etiquetas */
+    font-weight: 600;
+    color: #333;
+    font-family: 'Poppins', sans-serif;
+    user-select: none;
+  }
+  .progress {
+    flex: 1;
+    height: 25px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 5px rgb(0 0 0 / 0.1);
+  }
+  .progress-bar {
+    transition: width 1.2s ease-in-out;
+    font-weight: 500;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+  }
+/* Estilos para sección info adicional */
+#info-adicional {
+    max-width: 700px;
+    margin: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    color: #89f7fe;
+  }
+  
+  #info-adicional h3 {
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: #0d6efd; /* color bootstrap primary */
+    text-align: center;
+  }
+  
+  /* Canvas para efecto spark */
+  .spark-canvas {
+    position: fixed;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 1000;
+    mix-blend-mode: screen;
+  }
+  .accordion-button {
+    color: white !important; /* texto blanco en botones */
+    background-color: #0d6efd; /* fondo azul bootstrap primary */
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+  }
+  
+  /* Cuando está abierto (no collapsed), fondo más oscuro */
+  .accordion-button:not(.collapsed) {
+    background-color: #084298;
+    color: white !important;
+  }
+  
+  /* Texto blanco en el contenido */
+  .accordion-body {
+    color: white;
+    background-color: #0b5ed7; /* azul intermedio */
+  }
+  
+  .fondo-activo {
+    background-color: #3da38a !important; /* fondo azul bootstrap */
+    color: white !important;
+  }
+  .accordion-button.activo {
+    background-color: #816ae9 !important; /* azul más oscuro o el que prefieras */
+    color: rgb(222, 238, 151) !important;
+  }
+  .accordion-body.activo {
+    background-color: #fdc459; /* azul oscuro o el que prefieras */
+    color: white;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  

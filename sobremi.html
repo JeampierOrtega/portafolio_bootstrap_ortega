@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sobre mí - Andy Ortega Ortega</title>
+
+  <!-- Fuentes, Bootstrap y CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="estilos.css" />
+    <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+
+  <!-- Header / menú -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+      <div class="container">
+        <a class="navbar-brand" href="#">Andy Ortega</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="sobremi.html">Sobre mí</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="proyectos.html">Proyectos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="habilidades.html">Habilidades</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contacto.html">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container mt-5">
+    <section id="sobre-mi" class="mostrar">
+      <h2>Sobre mí</h2>
+      <div class="perfil">
+        <img src="https://avatars.githubusercontent.com/u/000000?v=4" alt="Foto de Andy Ortega" class="foto-perfil" />
+        <div class="descripcion">
+          <p>
+            ¡Hola! Soy Andy Ortega Ortega, un apasionado desarrollador web con experiencia en
+            crear soluciones digitales eficientes y atractivas. Me encanta trabajar en proyectos que
+            combinan funcionalidad y diseño, siempre buscando aprender nuevas tecnologías y mejorar
+            mis habilidades.
+          </p>
+          <p>
+            Tengo experiencia en HTML, CSS, JavaScript, y frameworks modernos como React y Vue. Además,
+            disfruto colaborar en equipos ágiles para lograr productos de alta calidad.
+          </p>
+          <p>
+            En mi tiempo libre, me gusta contribuir a proyectos de código abierto, leer sobre las últimas
+            tendencias tecnológicas y jugar videojuegos estratégicos.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <section id="info-adicional" class="mt-5">
+    <h3>¿De dónde soy y cuáles son mis preferencias?</h3>
+    <div class="accordion accordion-flush" id="accordionFlushExample">
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="flush-headingOne">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+            ¿De dónde soy?
+          </button>
+        </h2>
+        <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
+          <div class="accordion-body">
+            Soy de Huancayo, una ciudad llena de cultura y tradición en el corazón del Perú. Me encanta la calidez de su gente y la belleza de sus paisajes.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="flush-headingTwo">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+            ¿Cuáles son mis preferencias?
+          </button>
+        </h2>
+        <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample">
+          <div class="accordion-body">
+            Me gusta programar porque me permite crear soluciones que impactan positivamente en las personas. También disfruto jugar ajedrez, ya que me ayuda a mejorar mi pensamiento estratégico y concentración.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="flush-headingThree">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+            ¿Qué más me gusta?
+          </button>
+        </h2>
+        <div id="flush-collapseThree" class="accordion-collapse collapse" aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
+          <div class="accordion-body">
+            Además, disfruto aprender nuevas tecnologías, colaborar en proyectos de código abierto y explorar la música clásica para relajarme después de largas jornadas de trabajo.
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Canvas para efecto especial -->
+    <canvas id="sparkCanvas" class="spark-canvas"></canvas>
+  </section>
+  
+
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <p>&copy; 2025 Andy Ortega. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
